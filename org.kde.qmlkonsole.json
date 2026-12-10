@@ -65,8 +65,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/qmlkonsole-26.08.3.tar.xz",
-                    "sha256": "8fc2c3817a2d3e82b09abc19b111a3cd90109d8cd8fe5161c637a0d7d1e4b043",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/qmlkonsole-26.12.0.tar.xz",
+                    "sha256": "a5afd56dd4c2a7644a889f1e1914571862ead6a609e225bf2d6ce636645bbb86",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
